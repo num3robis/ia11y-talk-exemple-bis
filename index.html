@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="fr" data-title-i18n="home.title">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Découvrez notre collection de peluches artisanales. Livraison rapide, qualité premium." />
+  <title>Peluches Douces — Accueil</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- Skip link (accessibilité) -->
+  <a href="#main-content" class="skip-link" data-i18n="skip.link">Aller au contenu principal</a>
+
+  <!-- =====================================================
+       EN-TÊTE / NAVIGATION
+  ====================================================== -->
+  <header class="site-header" role="banner">
+    <div class="site-header__inner">
+
+      <a href="index.html" class="site-logo"
+         aria-label="Peluches Douces — retour à l'accueil"
+         data-i18n-attr="aria-label:nav.logo.aria">
+        <span class="site-logo__icon" aria-hidden="true">🧸</span>
+        Peluches Douces
+      </a>
+
+      <nav class="main-nav" aria-label="Navigation principale">
+        <ul class="main-nav__list" role="list">
+          <li>
+            <a href="index.html" class="main-nav__link" aria-current="page"
+               data-i18n="nav.home">Accueil</a>
+          </li>
+          <li>
+            <a href="products.html" class="main-nav__link"
+               data-i18n="nav.products">Nos Peluches</a>
+          </li>
+          <li>
+            <a href="contact.html" class="main-nav__link"
+               data-i18n="nav.contact">Contact &amp; Commande</a>
+          </li>
+        </ul>
+
+        <!-- Sélecteur de langue -->
+        <div class="lang-switcher" role="group" aria-label="Choix de la langue">
+          <button class="lang-btn" data-lang="fr"
+                  aria-pressed="true"
+                  data-i18n-attr="aria-label:nav.lang-fr.aria"
+                  aria-label="Passer en français">
+            FR
+          </button>
+          <button class="lang-btn" data-lang="en"
+                  aria-pressed="false"
+                  data-i18n-attr="aria-label:nav.lang-en.aria"
+                  aria-label="Switch to English">
+            EN
+          </button>
+        </div>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- =====================================================
+       CONTENU PRINCIPAL
+  ====================================================== -->
+  <main id="main-content" tabindex="-1">
+
+    <!-- =================================================
+         CARROUSEL PRODUITS PHARES
+    ================================================== -->
+    <section class="carousel-section container"
+             aria-labelledby="carousel-heading"
+             data-i18n-attr="aria-label:carousel.region.label">
+
+      <div class="section-header">
+        <h1 id="carousel-heading" data-i18n="carousel.region.label">Produits phares</h1>
+        <p data-i18n="store.p1">Découvrez nos coups de cœur de la saison.</p>
+      </div>
+
+      <!-- Carrousel -->
+      <div class="carousel"
+           role="region"
+           aria-roledescription="carousel"
+           data-i18n-attr="aria-label:carousel.region.label"
+           aria-label="Produits phares"
+           data-carousel>
+
+        <!-- Annonce live (lecteur d'écran) -->
+        <div aria-live="polite" aria-atomic="true" class="sr-only" data-carousel-live></div>
+
+        <!-- Track (piste des slides) -->
+        <div class="carousel__track" data-carousel-track>
+
+          <!-- ---- Slide 1 : Lion ---- -->
+          <div class="carousel__slide"
+               role="group"
+               aria-roledescription="slide"
+               aria-label="1 sur 3 — Lion Maxou"
+               data-carousel-slide>
+
+            <div class="carousel__img-wrapper">
+              <!-- IMAGE : Illustration d'un lion en peluche brun doré,
+                   assis, grande crinière bouclée beige, yeux brodés noirs
+                   expressifs, nez rose en relief, corps doux et rebondi.
+                   Style illustration chaleureux pour enfant. -->
+              <div class="carousel__img-placeholder" role="img"
+                   aria-label="Illustration d'un lion en peluche brun doré, assis, avec une grande crinière bouclée beige, yeux brodés noirs expressifs, nez rose en relief, corps doux et rebondi."
+                   data-i18n-attr="aria-label:slide.1.img.alt">
+                <span class="placeholder-icon" aria-hidden="true">🦁</span>
+                <span class="placeholder-alt" data-i18n="slide.1.img.alt">
+                  Illustration d'un lion en peluche brun doré, assis, avec une grande crinière bouclée beige, yeux brodés noirs expressifs, nez rose en relief, corps doux et rebondi.
+                </span>
+              </div>
+            </div>
+
+            <div class="carousel__content">
+              <span class="carousel__badge" data-i18n="hero.badge" aria-hidden="true">Coup de cœur</span>
+              <h2 class="carousel__title" data-i18n="slide.1.name">Lion Maxou</h2>
+              <p class="carousel__desc" data-i18n="slide.1.desc">
+                Majestueux et tout doux, avec sa crinière en peluche longue beige dorée.
+              </p>
+              <p class="carousel__price">
+                <span class="sr-only">Prix :</span>
+                <span data-i18n="slide.1.price">24,99 €</span>
+              </p>
+              <a href="product-lion.html" class="btn btn--primary"
+                 data-i18n="slide.1.cta">Voir le Lion Maxou</a>
+            </div>
+          </div>
+
+          <!-- ---- Slide 2 : Perroquet ---- -->
+          <div class="carousel__slide"
+               role="group"
+               aria-roledescription="slide"
+               aria-label="2 sur 3 — Perroquet Coco"
+               data-carousel-slide>
+
+            <div class="carousel__img-wrapper">
+              <!-- IMAGE : Illustration d'un perroquet en peluche aux couleurs
+                   vives : plumes rouges, bleues et jaunes, ailes déployées,
+                   bec jaune crochu en relief brodé, yeux ronds brillants,
+                   perché sur une branche stylisée. Style illustration joyeuse. -->
+              <div class="carousel__img-placeholder" role="img"
+                   aria-label="Illustration d'un perroquet en peluche aux couleurs vives : plumes rouges, bleues et jaunes, ailes déployées, bec jaune crochu, perché sur une branche."
+                   data-i18n-attr="aria-label:slide.2.img.alt">
+                <span class="placeholder-icon" aria-hidden="true">🦜</span>
+                <span class="placeholder-alt" data-i18n="slide.2.img.alt">
+                  Illustration d'un perroquet en peluche aux couleurs vives : plumes rouges, bleues et jaunes, ailes déployées, bec jaune crochu en relief brodé.
+                </span>
+              </div>
+            </div>
+
+            <div class="carousel__content">
+              <span class="carousel__badge" data-i18n="hero.badge" aria-hidden="true">Coup de cœur</span>
+              <h2 class="carousel__title" data-i18n="slide.2.name">Perroquet Coco</h2>
+              <p class="carousel__desc" data-i18n="slide.2.desc">
+                Coloré comme un arc-en-ciel, ses plumes en tissu brillant vont enchanter toute la famille.
+              </p>
+              <p class="carousel__price">
+                <span class="sr-only">Prix :</span>
+                <span data-i18n="slide.2.price">19,99 €</span>
+              </p>
+              <a href="products.html" class="btn btn--primary"
+                 data-i18n="slide.2.cta">Voir le Perroquet Coco</a>
+            </div>
+          </div>
+
+          <!-- ---- Slide 3 : Lapin ---- -->
+          <div class="carousel__slide"
+               role="group"
+               aria-roledescription="slide"
+               aria-label="3 sur 3 — Lapin Filou"
+               data-carousel-slide>
+
+            <div class="carousel__img-wrapper">
+              <!-- IMAGE : Illustration d'un lapin en peluche blanc et rose,
+                   assis avec ses longues oreilles dressées, ventre rebondi
+                   rose pâle, petit nez triangulaire brodé rose, yeux noirs
+                   ronds brillants. Style doux et pastel pour bébé. -->
+              <div class="carousel__img-placeholder" role="img"
+                   aria-label="Illustration d'un lapin en peluche blanc et rose, assis avec ses longues oreilles dressées, ventre rose pâle rebondi."
+                   data-i18n-attr="aria-label:slide.3.img.alt">
+                <span class="placeholder-icon" aria-hidden="true">🐰</span>
+                <span class="placeholder-alt" data-i18n="slide.3.img.alt">
+                  Illustration d'un lapin en peluche blanc et rose, assis avec ses longues oreilles dressées, ventre rebondi rose pâle.
+                </span>
+              </div>
+            </div>
+
+            <div class="carousel__content">
+              <span class="carousel__badge" data-i18n="hero.badge" aria-hidden="true">Coup de cœur</span>
+              <h2 class="carousel__title" data-i18n="slide.3.name">Lapin Filou</h2>
+              <p class="carousel__desc" data-i18n="slide.3.desc">
+                Ses grandes oreilles roses et son ventre ultra-doux en font le favori des tout-petits.
+              </p>
+              <p class="carousel__price">
+                <span class="sr-only">Prix :</span>
+                <span data-i18n="slide.3.price">17,99 €</span>
+              </p>
+              <a href="products.html" class="btn btn--primary"
+                 data-i18n="slide.3.cta">Voir le Lapin Filou</a>
+            </div>
+          </div>
+
+        </div><!-- /track -->
+
+        <!-- Contrôles -->
+        <div class="carousel__controls">
+          <button class="carousel__btn" aria-label="Diapositive précédente"
+                  data-i18n-attr="aria-label:carousel.prev"
+                  data-carousel-prev>
+            ‹
+          </button>
+          <div class="carousel__indicators" role="list"
+               aria-label="Indicateurs de diapositive"
+               data-carousel-dots>
+          </div>
+          <button class="carousel__btn" aria-label="Diapositive suivante"
+                  data-i18n-attr="aria-label:carousel.next"
+                  data-carousel-next>
+            ›
+          </button>
+        </div>
+
+      </div><!-- /carousel -->
+    </section>
+
+    <!-- =================================================
+         SECTION MAGASIN PHYSIQUE
+    ================================================== -->
+    <section class="store-section"
+             aria-labelledby="store-heading"
+             data-i18n-attr="aria-label:store.section.label">
+      <div class="store-section__inner">
+
+        <!-- Image du magasin -->
+        <div class="store-img-wrapper">
+          <!-- IMAGE STOCK : Photographie d'une boutique de peluches lumineuse
+               et accueillante : murs blancs avec étagères en bois naturel
+               garnies de peluches colorées, sol en parquet clair, comptoir
+               en bois avec un vase de fleurs, lumière naturelle depuis une
+               vitrine donnant sur une rue piétonne. Ambiance chaleureuse. -->
+          <div class="store-img-placeholder" role="img"
+               aria-label="Photographie d'une boutique de peluches lumineuse : murs blancs avec étagères en bois garnies de peluches colorées, sol parquet clair, lumière naturelle depuis une vitrine."
+               data-i18n-attr="aria-label:store.img.alt">
+            <span class="placeholder-icon" aria-hidden="true">🏪</span>
+            <span class="placeholder-alt" data-i18n="store.img.alt">
+              Photographie d'une boutique de peluches lumineuse et accueillante : murs blancs ornés d'étagères en bois naturel garnies de peluches colorées, sol en parquet clair, comptoir en bois avec vase de fleurs.
+            </span>
+          </div>
+        </div>
+
+        <!-- Texte -->
+        <div class="store-text">
+          <h2 id="store-heading" data-i18n="store.heading">Visitez notre boutique</h2>
+          <p data-i18n="store.p1">
+            Située au cœur de Lyon, notre boutique physique vous accueille du mardi au samedi pour une expérience unique.
+          </p>
+          <p data-i18n="store.p2">
+            Nos conseillères sont disponibles pour vous aider à trouver le cadeau parfait.
+          </p>
+          <ul class="store-info-list" role="list">
+            <li data-i18n="store.item.1">Mardi – Samedi : 10h – 19h</li>
+            <li data-i18n="store.item.2">12 rue de la Tendresse, 69001 Lyon</li>
+            <li data-i18n="store.item.3">Click &amp; Collect disponible</li>
+            <li data-i18n="store.item.4">Emballage cadeau offert</li>
+          </ul>
+          <a href="contact.html" class="btn btn--primary" style="margin-top:1.5rem"
+             data-i18n="store.cta">Nous contacter</a>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =====================================================
+       PIED DE PAGE
+  ====================================================== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="site-footer__inner">
+
+      <div class="footer-col">
+        <h3 data-i18n="footer.col1.heading">Peluches Douces</h3>
+        <p data-i18n="footer.col1.text">
+          Des peluches artisanales fabriquées avec amour depuis 2010.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h3 data-i18n="footer.col2.heading">Navigation</h3>
+        <ul role="list">
+          <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
+          <li><a href="products.html" data-i18n="nav.products">Nos Peluches</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact &amp; Commande</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3 data-i18n="footer.col3.heading">Informations</h3>
+        <ul role="list">
+          <li><a href="#" data-i18n="footer.legal">Mentions légales</a></li>
+          <li><a href="#" data-i18n="footer.privacy">Confidentialité</a></li>
+          <li><a href="#" data-i18n="footer.cgv">CGV</a></li>
+        </ul>
+      </div>
+
+    </div>
+    <div class="site-footer__bottom">
+      <p data-i18n="footer.copyright">© 2026 Peluches Douces. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

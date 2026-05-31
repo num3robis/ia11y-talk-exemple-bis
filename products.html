@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="fr" data-title-i18n="products.title">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Découvrez tout notre catalogue de peluches artisanales : lion, lapin, perroquet, ours polaire et bien d'autres." />
+  <title>Nos Peluches — Catalogue</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link" data-i18n="skip.link">Aller au contenu principal</a>
+
+  <!-- =====================================================
+       EN-TÊTE
+  ====================================================== -->
+  <header class="site-header" role="banner">
+    <div class="site-header__inner">
+
+      <a href="index.html" class="site-logo"
+         aria-label="Peluches Douces — retour à l'accueil"
+         data-i18n-attr="aria-label:nav.logo.aria">
+        <span class="site-logo__icon" aria-hidden="true">🧸</span>
+        Peluches Douces
+      </a>
+
+      <nav class="main-nav" aria-label="Navigation principale">
+        <ul class="main-nav__list" role="list">
+          <li>
+            <a href="index.html" class="main-nav__link"
+               data-i18n="nav.home">Accueil</a>
+          </li>
+          <li>
+            <a href="products.html" class="main-nav__link" aria-current="page"
+               data-i18n="nav.products">Nos Peluches</a>
+          </li>
+          <li>
+            <a href="contact.html" class="main-nav__link"
+               data-i18n="nav.contact">Contact &amp; Commande</a>
+          </li>
+        </ul>
+
+        <div class="lang-switcher" role="group" aria-label="Choix de la langue">
+          <button class="lang-btn" data-lang="fr" aria-pressed="true"
+                  aria-label="Passer en français"
+                  data-i18n-attr="aria-label:nav.lang-fr.aria">FR</button>
+          <button class="lang-btn" data-lang="en" aria-pressed="false"
+                  aria-label="Switch to English"
+                  data-i18n-attr="aria-label:nav.lang-en.aria">EN</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- =====================================================
+       CONTENU PRINCIPAL
+  ====================================================== -->
+  <main id="main-content" tabindex="-1">
+
+    <!-- Hero page intérieure -->
+    <div class="page-hero">
+      <div class="container">
+        <h1 data-i18n="products.h1">Notre catalogue</h1>
+        <p data-i18n="products.subtitle">Découvrez toute notre collection de peluches fabriquées avec amour.</p>
+      </div>
+    </div>
+
+    <!-- Grille produits -->
+    <section class="products-section container"
+             aria-labelledby="products-heading">
+
+      <h2 id="products-heading" class="sr-only" data-i18n="products.grid.label">Liste des produits</h2>
+
+      <ul class="product-grid" role="list" data-i18n-attr="aria-label:products.grid.label">
+
+        <!-- ---- Produit 1 : Lion ---- -->
+        <li>
+          <article class="product-card" aria-labelledby="prod-1-name">
+            <div class="product-card__img-wrapper">
+              <!-- IMAGE STOCK : Peluche lion brun doré assis, crinière beige bouclée
+                   volumineuse, yeux brodés noirs, nez rose en relief, taille 35 cm.
+                   Fond blanc épuré. -->
+              <div class="product-card__img-placeholder" role="img"
+                   aria-label="Peluche lion brun doré assis, crinière beige bouclée, yeux brodés noirs, 35 cm, fond blanc."
+                   data-i18n-attr="aria-label:product.1.img.alt">
+                <span class="placeholder-icon" aria-hidden="true">🦁</span>
+                <span class="placeholder-alt" data-i18n="product.1.img.alt">
+                  Peluche lion brun doré assis, crinière beige bouclée volumineuse, yeux brodés noirs, 35 cm. Fond blanc.
+                </span>
+              </div>
+            </div>
+            <div class="product-card__body">
+              <h2 class="product-card__name" id="prod-1-name" data-i18n="product.1.name">Lion Maxou</h2>
+              <p class="product-card__desc" data-i18n="product.1.desc">
+                Crinière bouclée, regard expressif. Le roi incontesté des chambres d'enfants.
+              </p>
+            </div>
+            <div class="product-card__footer">
+              <span class="product-card__price">
+                <span class="sr-only">Prix :</span>
+                <span data-i18n="product.1.price">24,99 €</span>
+              </span>
+              <a href="product-lion.html" class="btn btn--primary"
+                 aria-label="Voir le produit Lion Maxou — 24,99 €"
+                 data-i18n="product.cta">Voir le produit</a>
+            </div>
+          </article>
+        </li>
+
+        <!-- ---- Produit 2 : Perroquet ---- -->
+        <li>
+          <article class="product-card" aria-labelledby="prod-2-name">
+            <div class="product-card__img-wrapper">
+              <!-- IMAGE STOCK : Peluche perroquet aux couleurs vives rouge,
+                   bleu et jaune, ailes légèrement déployées, bec jaune crochu
+                   brodé, 30 cm. Fond blanc. -->
+              <div class="product-card__img-placeholder" role="img"
+                   aria-label="Peluche perroquet rouge bleu et jaune, ailes déployées, bec jaune brodé, 30 cm, fond blanc."
+                   data-i18n-attr="aria-label:product.2.img.alt">
+                <span class="placeholder-icon" aria-hidden="true">🦜</span>
+                <span class="placeholder-alt" data-i18n="product.2.img.alt">
+                  Peluche perroquet aux couleurs vives rouge, bleu et jaune, bec jaune crochu brodé, 30 cm. Fond blanc.
+                </span>
+              </div>
+            </div>
+            <div class="product-card__body">
+              <h2 class="product-card__name" id="prod-2-name" data-i18n="product.2.name">Perroquet Coco</h2>
+              <p class="product-card__desc" data-i18n="product.2.desc">
+                Plumes multicolores en tissu brillant, bec jaune brodé. Un oiseau plein de caractère.
+              </p>
+            </div>
+            <div class="product-card__footer">
+              <span class="product-card__price">
+                <span class="sr-only">Prix :</span>
+                <span data-i18n="product.2.price">19,99 €</span>
+              </span>
+              <a href="products.html" class="btn btn--primary"
+                 aria-label="Voir le produit Perroquet Coco — 19,99 €"
+                 data-i18n="product.cta">Voir le produit</a>
+            </div>
+          </article>
+        </li>
+
+        <!-- ---- Produit 3 : Lapin ---- -->
+        <li>
+          <article class="product-card" aria-labelledby="prod-3-name">
+            <div class="product-card__img-wrapper">
+              <!-- IMAGE STOCK : Peluche lapin blanc et rose, longues oreilles
+                   dressées, nez brodé rose, yeux noirs brillants, 28 cm.
+                   Fond blanc pastel. -->
+              <div class="product-card__img-placeholder" role="img"
+                   aria-label="Peluche lapin blanc et rose, oreilles dressées, nez brodé rose, 28 cm, fond blanc pastel."
+                   data-i18n-attr="aria-label:product.3.img.alt">
+                <span class="placeholder-icon" aria-hidden="true">🐰</span>
+                <span class="placeholder-alt" data-i18n="product.3.img.alt">
+                  Peluche lapin blanc et rose, longues oreilles dressées, nez brodé rose, 28 cm. Fond blanc pastel.
+                </span>
+              </div>
+            </div>
+            <div class="product-card__body">
+              <h2 class="product-card__name" id="prod-3-name" data-i18n="product.3.name">Lapin Filou</h2>
+              <p class="product-card__desc" data-i18n="product.3.desc">
+                Grandes oreilles roses, ventre ultra-doux. Le chouchou des tout-petits depuis 10 ans.
+              </p>
+            </div>
+            <div class="product-card__footer">
+              <span class="product-card__price">
+                <span class="sr-only">Prix :</span>
+                <span data-i18n="product.3.price">17,99 €</span>
+              </span>
+              <a href="products.html" class="btn btn--primary"
+                 aria-label="Voir le produit Lapin Filou — 17,99 €"
+                 data-i18n="product.cta">Voir le produit</a>
+            </div>
+          </article>
+        </li>
+
+        <!-- ---- Produit 4 : Ours Polaire ---- -->
+        <li>
+          <article class="product-card" aria-labelledby="prod-4-name">
+            <div class="product-card__img-wrapper">
+              <!-- IMAGE STOCK : Peluche ours polaire blanc immaculé, fourrure
+                   douce et duveteuse, yeux brodés bleu glacier, nez noir en
+                   relief, assis, 40 cm. Fond blanc légèrement bleuté. -->
+              <div class="product-card__img-placeholder" role="img"
+                   aria-label="Peluche ours polaire blanc immaculé, yeux brodés bleu glacier, assis, 40 cm, fond légèrement bleuté."
+                   data-i18n-attr="aria-label:product.4.img.alt">
+                <span class="placeholder-icon" aria-hidden="true">🐻‍❄️</span>
+                <span class="placeholder-alt" data-i18n="product.4.img.alt">
+                  Peluche ours polaire blanc immaculé, fourrure duveteuse, yeux brodés bleu glacier, 40 cm. Fond blanc légèrement bleuté.
+                </span>
+              </div>
+            </div>
+            <div class="product-card__body">
+              <h2 class="product-card__name" id="prod-4-name" data-i18n="product.4.name">Ours Polaire Blizzard</h2>
+              <p class="product-card__desc" data-i18n="product.4.desc">
+                Fourrure blanche immaculée, yeux brodés bleus glacés. Douceur arctique garantie.
+              </p>
+            </div>
+            <div class="product-card__footer">
+              <span class="product-card__price">
+                <span class="sr-only">Prix :</span>
+                <span data-i18n="product.4.price">22,99 €</span>
+              </span>
+              <a href="products.html" class="btn btn--primary"
+                 aria-label="Voir le produit Ours Polaire Blizzard — 22,99 €"
+                 data-i18n="product.cta">Voir le produit</a>
+            </div>
+          </article>
+        </li>
+
+        <!-- ---- Produit 5 : Renard ---- -->
+        <li>
+          <article class="product-card" aria-labelledby="prod-5-name">
+            <div class="product-card__img-wrapper">
+              <!-- IMAGE STOCK : Peluche renard roux avec ventre blanc, queue
+                   volumineuse à pointe blanche, oreilles pointues doublées
+                   de blanc, museau brodé délicat, 32 cm. Fond beige naturel. -->
+              <div class="product-card__img-placeholder" role="img"
+                   aria-label="Peluche renard roux, ventre blanc, queue volumineuse, oreilles pointues, museau brodé, 32 cm, fond beige."
+                   data-i18n-attr="aria-label:product.5.img.alt">
+                <span class="placeholder-icon" aria-hidden="true">🦊</span>
+                <span class="placeholder-alt" data-i18n="product.5.img.alt">
+                  Peluche renard roux avec ventre blanc, queue volumineuse à pointe blanche, museau brodé délicat, 32 cm. Fond beige naturel.
+                </span>
+              </div>
+            </div>
+            <div class="product-card__body">
+              <h2 class="product-card__name" id="prod-5-name" data-i18n="product.5.name">Renard Roux Futé</h2>
+              <p class="product-card__desc" data-i18n="product.5.desc">
+                Queue touffue blanc et roux, oreilles pointues, museau brodé finement.
+              </p>
+            </div>
+            <div class="product-card__footer">
+              <span class="product-card__price">
+                <span class="sr-only">Prix :</span>
+                <span data-i18n="product.5.price">21,99 €</span>
+              </span>
+              <a href="products.html" class="btn btn--primary"
+                 aria-label="Voir le produit Renard Roux Futé — 21,99 €"
+                 data-i18n="product.cta">Voir le produit</a>
+            </div>
+          </article>
+        </li>
+
+        <!-- ---- Produit 6 : Pingouin ---- -->
+        <li>
+          <article class="product-card" aria-labelledby="prod-6-name">
+            <div class="product-card__img-wrapper">
+              <!-- IMAGE STOCK : Peluche pingouin petit et rond, dos noir
+                   brillant, ventre blanc, bec et pattes orange brodés,
+                   écharpe rouge en tissu cousu, 22 cm. Fond blanc. -->
+              <div class="product-card__img-placeholder" role="img"
+                   aria-label="Peluche pingouin petit et rond, dos noir, ventre blanc, écharpe rouge, 22 cm, fond blanc."
+                   data-i18n-attr="aria-label:product.6.img.alt">
+                <span class="placeholder-icon" aria-hidden="true">🐧</span>
+                <span class="placeholder-alt" data-i18n="product.6.img.alt">
+                  Peluche pingouin petit et rond, dos noir brillant, ventre blanc, écharpe rouge en tissu cousu, 22 cm. Fond blanc.
+                </span>
+              </div>
+            </div>
+            <div class="product-card__body">
+              <h2 class="product-card__name" id="prod-6-name" data-i18n="product.6.name">Pingouin Pablo</h2>
+              <p class="product-card__desc" data-i18n="product.6.desc">
+                Petit et rond, ventre blanc, dos noir, écharpe rouge brodée. L'ami de l'hiver.
+              </p>
+            </div>
+            <div class="product-card__footer">
+              <span class="product-card__price">
+                <span class="sr-only">Prix :</span>
+                <span data-i18n="product.6.price">16,99 €</span>
+              </span>
+              <a href="products.html" class="btn btn--primary"
+                 aria-label="Voir le produit Pingouin Pablo — 16,99 €"
+                 data-i18n="product.cta">Voir le produit</a>
+            </div>
+          </article>
+        </li>
+
+        <!-- ---- Produit 7 : Éléphant ---- -->
+        <li>
+          <article class="product-card" aria-labelledby="prod-7-name">
+            <div class="product-card__img-wrapper">
+              <!-- IMAGE STOCK : Peluche éléphant gris chiné, longue trompe
+                   souple et tombante, grandes oreilles arrondies, yeux brodés
+                   noirs, petite queue torsadée, 45 cm. Fond gris clair. -->
+              <div class="product-card__img-placeholder" role="img"
+                   aria-label="Peluche éléphant gris chiné, longue trompe souple, grandes oreilles, 45 cm, fond gris clair."
+                   data-i18n-attr="aria-label:product.7.img.alt">
+                <span class="placeholder-icon" aria-hidden="true">🐘</span>
+                <span class="placeholder-alt" data-i18n="product.7.img.alt">
+                  Peluche éléphant gris chiné, longue trompe souple, grandes oreilles arrondies, 45 cm. Fond gris clair.
+                </span>
+              </div>
+            </div>
+            <div class="product-card__body">
+              <h2 class="product-card__name" id="prod-7-name" data-i18n="product.7.name">Éléphant Babar</h2>
+              <p class="product-card__desc" data-i18n="product.7.desc">
+                Grande trompe souple, oreilles larges, gris doux chiné. Un géant tout en tendresse.
+              </p>
+            </div>
+            <div class="product-card__footer">
+              <span class="product-card__price">
+                <span class="sr-only">Prix :</span>
+                <span data-i18n="product.7.price">26,99 €</span>
+              </span>
+              <a href="products.html" class="btn btn--primary"
+                 aria-label="Voir le produit Éléphant Babar — 26,99 €"
+                 data-i18n="product.cta">Voir le produit</a>
+            </div>
+          </article>
+        </li>
+
+        <!-- ---- Produit 8 : Tigre ---- -->
+        <li>
+          <article class="product-card" aria-labelledby="prod-8-name">
+            <div class="product-card__img-wrapper">
+              <!-- IMAGE STOCK : Peluche tigre orange avec rayures noires
+                   brodées sur tout le corps, queue annelée, moustaches en
+                   fil blanc rigide, yeux verts brodés, 38 cm. Fond blanc. -->
+              <div class="product-card__img-placeholder" role="img"
+                   aria-label="Peluche tigre orange avec rayures noires brodées, queue annelée, yeux verts, 38 cm, fond blanc."
+                   data-i18n-attr="aria-label:product.8.img.alt">
+                <span class="placeholder-icon" aria-hidden="true">🐯</span>
+                <span class="placeholder-alt" data-i18n="product.8.img.alt">
+                  Peluche tigre orange avec rayures noires brodées, queue annelée, moustaches en fil blanc, 38 cm. Fond blanc.
+                </span>
+              </div>
+            </div>
+            <div class="product-card__body">
+              <h2 class="product-card__name" id="prod-8-name" data-i18n="product.8.name">Tigre Stripes</h2>
+              <p class="product-card__desc" data-i18n="product.8.desc">
+                Rayures orangées fines brodées, queue annelée, regard vif. Un félin en peluche magnifique.
+              </p>
+            </div>
+            <div class="product-card__footer">
+              <span class="product-card__price">
+                <span class="sr-only">Prix :</span>
+                <span data-i18n="product.8.price">23,99 €</span>
+              </span>
+              <a href="products.html" class="btn btn--primary"
+                 aria-label="Voir le produit Tigre Stripes — 23,99 €"
+                 data-i18n="product.cta">Voir le produit</a>
+            </div>
+          </article>
+        </li>
+
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- =====================================================
+       PIED DE PAGE
+  ====================================================== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="site-footer__inner">
+      <div class="footer-col">
+        <h3 data-i18n="footer.col1.heading">Peluches Douces</h3>
+        <p data-i18n="footer.col1.text">Des peluches artisanales fabriquées avec amour depuis 2010.</p>
+      </div>
+      <div class="footer-col">
+        <h3 data-i18n="footer.col2.heading">Navigation</h3>
+        <ul role="list">
+          <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
+          <li><a href="products.html" data-i18n="nav.products">Nos Peluches</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact &amp; Commande</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3 data-i18n="footer.col3.heading">Informations</h3>
+        <ul role="list">
+          <li><a href="#" data-i18n="footer.legal">Mentions légales</a></li>
+          <li><a href="#" data-i18n="footer.privacy">Confidentialité</a></li>
+          <li><a href="#" data-i18n="footer.cgv">CGV</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <p data-i18n="footer.copyright">© 2026 Peluches Douces. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

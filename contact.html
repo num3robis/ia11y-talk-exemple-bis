@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="fr" data-title-i18n="contact.title">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contactez Peluches Douces pour passer une commande ou poser vos questions. Réponse sous 24h." />
+  <title>Contact &amp; Commande — Peluches Douces</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link" data-i18n="skip.link">Aller au contenu principal</a>
+
+  <!-- =====================================================
+       EN-TÊTE
+  ====================================================== -->
+  <header class="site-header" role="banner">
+    <div class="site-header__inner">
+
+      <a href="index.html" class="site-logo"
+         aria-label="Peluches Douces — retour à l'accueil"
+         data-i18n-attr="aria-label:nav.logo.aria">
+        <span class="site-logo__icon" aria-hidden="true">🧸</span>
+        Peluches Douces
+      </a>
+
+      <nav class="main-nav" aria-label="Navigation principale">
+        <ul class="main-nav__list" role="list">
+          <li>
+            <a href="index.html" class="main-nav__link"
+               data-i18n="nav.home">Accueil</a>
+          </li>
+          <li>
+            <a href="products.html" class="main-nav__link"
+               data-i18n="nav.products">Nos Peluches</a>
+          </li>
+          <li>
+            <a href="contact.html" class="main-nav__link" aria-current="page"
+               data-i18n="nav.contact">Contact &amp; Commande</a>
+          </li>
+        </ul>
+
+        <div class="lang-switcher" role="group" aria-label="Choix de la langue">
+          <button class="lang-btn" data-lang="fr" aria-pressed="true"
+                  aria-label="Passer en français"
+                  data-i18n-attr="aria-label:nav.lang-fr.aria">FR</button>
+          <button class="lang-btn" data-lang="en" aria-pressed="false"
+                  aria-label="Switch to English"
+                  data-i18n-attr="aria-label:nav.lang-en.aria">EN</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- =====================================================
+       CONTENU PRINCIPAL
+  ====================================================== -->
+  <main id="main-content" tabindex="-1">
+
+    <!-- Hero page intérieure -->
+    <div class="page-hero">
+      <div class="container">
+        <h1 data-i18n="contact.h1">Nous contacter</h1>
+        <p data-i18n="contact.subtitle">Passez une commande ou posez-nous vos questions.</p>
+      </div>
+    </div>
+
+    <section class="contact-section container" aria-labelledby="contact-h1">
+      <h2 id="contact-h1" class="sr-only" data-i18n="contact.h1">Nous contacter</h2>
+
+      <div class="contact-grid">
+
+        <!-- ---- Coordonnées --------------------------------- -->
+        <div class="contact-info">
+          <h2 data-i18n="contact.info.h2">Coordonnées</h2>
+          <p data-i18n="contact.info.p">
+            Notre équipe répond dans un délai de 24 h du lundi au vendredi. Pour les commandes urgentes, appelez-nous directement.
+          </p>
+
+          <ul class="contact-details" role="list">
+            <li>
+              <span class="detail-icon" aria-hidden="true">📍</span>
+              <span data-i18n="contact.addr">12 rue de la Tendresse, 69001 Lyon</span>
+            </li>
+            <li>
+              <span class="detail-icon" aria-hidden="true">📞</span>
+              <a href="tel:+33472000000" data-i18n="contact.tel">+33 4 72 00 00 00</a>
+            </li>
+            <li>
+              <span class="detail-icon" aria-hidden="true">✉️</span>
+              <a href="mailto:contact@peluchesdouces.fr"
+                 data-i18n="contact.email">contact@peluchesdouces.fr</a>
+            </li>
+            <li>
+              <span class="detail-icon" aria-hidden="true">🕐</span>
+              <span data-i18n="contact.hours">Mar – Sam : 10h – 19h</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- ---- Formulaire ---------------------------------- -->
+        <div>
+
+          <!-- Alerte retour de soumission (role="alert" pour annonce SR) -->
+          <div role="alert"
+               aria-live="assertive"
+               class="form-alert"
+               data-form-alert
+               data-visible="false"
+               tabindex="-1">
+          </div>
+
+          <form class="order-form"
+                novalidate
+                data-contact-form
+                aria-labelledby="form-legend">
+
+            <fieldset style="border:none;padding:0;margin:0">
+              <legend id="form-legend" class="sr-only"
+                      data-i18n="form.legend">Votre demande</legend>
+
+              <!-- Note champs obligatoires -->
+              <p class="form-hint" style="margin-bottom:.5rem">
+                <span data-i18n="form.required.note">Les champs marqués d'un * sont obligatoires.</span>
+              </p>
+
+              <!-- Nom -->
+              <div class="form-group">
+                <label for="field-name">
+                  <span data-i18n="form.name.label">Nom complet</span>
+                  <span class="required-mark" aria-hidden="true">*</span>
+                </label>
+                <input type="text"
+                       id="field-name"
+                       class="form-control"
+                       autocomplete="name"
+                       required
+                       aria-required="true"
+                       aria-describedby="err-name"
+                       aria-invalid="false"
+                       data-err-required="form.err.name.required"
+                       placeholder="Ex : Marie Dupont"
+                       data-i18n-attr="placeholder:form.name.ph" />
+                <span id="err-name" class="field-error" role="alert" aria-hidden="true"></span>
+              </div>
+
+              <!-- Email -->
+              <div class="form-group">
+                <label for="field-email">
+                  <span data-i18n="form.email.label">Adresse e-mail</span>
+                  <span class="required-mark" aria-hidden="true">*</span>
+                </label>
+                <input type="email"
+                       id="field-email"
+                       class="form-control"
+                       autocomplete="email"
+                       required
+                       aria-required="true"
+                       aria-describedby="err-email"
+                       aria-invalid="false"
+                       data-err-required="form.err.email.required"
+                       placeholder="Ex : marie@email.com"
+                       data-i18n-attr="placeholder:form.email.ph" />
+                <span id="err-email" class="field-error" role="alert" aria-hidden="true"></span>
+              </div>
+
+              <!-- Produit souhaité -->
+              <div class="form-group">
+                <label for="field-product">
+                  <span data-i18n="form.product.label">Produit souhaité</span>
+                  <span class="required-mark" aria-hidden="true">*</span>
+                </label>
+                <select id="field-product"
+                        class="form-control"
+                        required
+                        aria-required="true"
+                        aria-describedby="err-product"
+                        aria-invalid="false"
+                        data-err-required="form.err.product.required">
+                  <option value="" data-i18n="form.product.ph">— Choisissez un produit —</option>
+                  <option value="lion" data-i18n="product.1.name">Lion Maxou</option>
+                  <option value="parrot" data-i18n="product.2.name">Perroquet Coco</option>
+                  <option value="rabbit" data-i18n="product.3.name">Lapin Filou</option>
+                  <option value="polarbear" data-i18n="product.4.name">Ours Polaire Blizzard</option>
+                  <option value="fox" data-i18n="product.5.name">Renard Roux Futé</option>
+                  <option value="penguin" data-i18n="product.6.name">Pingouin Pablo</option>
+                  <option value="elephant" data-i18n="product.7.name">Éléphant Babar</option>
+                  <option value="tiger" data-i18n="product.8.name">Tigre Stripes</option>
+                </select>
+                <span id="err-product" class="field-error" role="alert" aria-hidden="true"></span>
+              </div>
+
+              <!-- Quantité -->
+              <div class="form-group">
+                <label for="field-qty">
+                  <span data-i18n="form.qty.label">Quantité</span>
+                </label>
+                <input type="number"
+                       id="field-qty"
+                       class="form-control"
+                       value="1"
+                       min="1"
+                       max="20"
+                       style="max-width:120px"
+                       aria-describedby="hint-qty"
+                       aria-invalid="false" />
+                <span id="hint-qty" class="form-hint" data-i18n="form.qty.hint">
+                  Entre 1 et 20
+                </span>
+              </div>
+
+              <!-- Message -->
+              <div class="form-group">
+                <label for="field-message">
+                  <span data-i18n="form.message.label">Message</span>
+                  <span class="required-mark" aria-hidden="true">*</span>
+                </label>
+                <textarea id="field-message"
+                          class="form-control"
+                          required
+                          rows="5"
+                          maxlength="500"
+                          aria-required="true"
+                          aria-describedby="err-message hint-message"
+                          aria-invalid="false"
+                          data-err-required="form.err.message.required"
+                          placeholder="Votre message, précisions sur la commande…"
+                          data-i18n-attr="placeholder:form.message.ph"></textarea>
+                <span id="err-message" class="field-error" role="alert" aria-hidden="true"></span>
+                <span id="hint-message" class="form-hint" data-i18n="form.message.hint">
+                  500 caractères maximum
+                </span>
+              </div>
+
+              <!-- Soumission -->
+              <button type="submit" class="btn btn--primary" style="margin-top:.5rem">
+                <span data-i18n="form.submit">Envoyer ma demande</span>
+              </button>
+
+            </fieldset>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =====================================================
+       PIED DE PAGE
+  ====================================================== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="site-footer__inner">
+      <div class="footer-col">
+        <h3 data-i18n="footer.col1.heading">Peluches Douces</h3>
+        <p data-i18n="footer.col1.text">Des peluches artisanales fabriquées avec amour depuis 2010.</p>
+      </div>
+      <div class="footer-col">
+        <h3 data-i18n="footer.col2.heading">Navigation</h3>
+        <ul role="list">
+          <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
+          <li><a href="products.html" data-i18n="nav.products">Nos Peluches</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact &amp; Commande</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3 data-i18n="footer.col3.heading">Informations</h3>
+        <ul role="list">
+          <li><a href="#" data-i18n="footer.legal">Mentions légales</a></li>
+          <li><a href="#" data-i18n="footer.privacy">Confidentialité</a></li>
+          <li><a href="#" data-i18n="footer.cgv">CGV</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <p data-i18n="footer.copyright">© 2026 Peluches Douces. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
